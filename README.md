@@ -310,9 +310,6 @@ codev/
 ├── public/
 │   └── Frontend assets
 │
-├── project_images/
-│   └── Project images
-│
 └── forge-app/
     ├── manifest.yml
     ├── package.json
