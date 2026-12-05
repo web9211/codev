@@ -4,8 +4,8 @@ import { fetch } from '@forge/api';
 const resolver = new Resolver();
 
 resolver.define('getArticles', async () => {
-  const apiUrl = "https://codev-dabb.onrender.com/api/forge/articles";
-  const apiKey = "b29d53c2b7b7b83b945e4c9182a95e8dcee8e2b00ad2ce5958a081e596f5fb7d";
+  const apiUrl = process.env.API_URL;
+  const apiKey = process.env.API_KEY;
 
   if (!apiUrl || !apiKey) {
     return {
