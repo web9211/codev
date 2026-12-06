@@ -2090,7 +2090,7 @@ app.get("/api/articles", async (req, res) => {
 
 /* READ-ONLY API FOR CODEV FORGE */
 app.get("/api/forge/articles", async (req, res) => {
-    const expectedKey = process.env.EXPECTED_KEY || "b29d53c2b7b7b83b945e4c9182a95e8dcee8e2b00ad2ce5958a081e596f5fb7d";
+    const expectedKey = process.env.EXPECTED_KEY || "";
     const suppliedKey = req.get("x-codev-forge-key") || "";
 
     const expected = Buffer.from(expectedKey);
